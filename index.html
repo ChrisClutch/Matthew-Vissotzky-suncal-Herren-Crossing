@@ -1,0 +1,743 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Herren Crossing — A Private Brief for Matthew Vissotzky | SunCal</title>
+<meta name="description" content="388 entitled acres inside Salem city limits. A private brief from Chris Blackburn, Clutch Industries, prepared for Matthew Vissotzky and SunCal." />
+<meta name="robots" content="noindex,nofollow" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=JetBrains+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --ink:#161513;
+    --ink-soft:#2b2825;
+    --paper:#f3efe7;
+    --paper-2:#ece6d8;
+    --rule:#1d1b18;
+    --moss:#3a4a2c;
+    --clay:#a8552c;
+    --gold:#b88a2c;
+    --sky:#3a4f63;
+    --accent:#c9421f;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Inter Tight",-apple-system,system-ui,sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+    line-height:1.5;
+    overflow-x:hidden;
+  }
+  body::before{
+    content:"";
+    position:fixed;inset:0;
+    background-image:
+      radial-gradient(rgba(22,21,19,.06) 1px, transparent 1px),
+      radial-gradient(rgba(22,21,19,.04) 1px, transparent 1px);
+    background-size:3px 3px, 7px 7px;
+    background-position: 0 0, 1px 1px;
+    pointer-events:none;
+    z-index:1;
+    mix-blend-mode:multiply;
+  }
+  main{position:relative;z-index:2}
+  a{color:var(--ink);text-decoration:none}
+  .mono{font-family:"JetBrains Mono",ui-monospace,monospace;letter-spacing:.02em}
+  .display{font-family:"Fraunces",Georgia,serif;font-style:normal;letter-spacing:-.02em;line-height:.95}
+  .italic{font-style:italic;font-family:"Fraunces",Georgia,serif}
+
+  /* ── top bar ─────────────────────────────────────── */
+  .topbar{
+    border-bottom:1px solid var(--rule);
+    background:var(--paper);
+    padding:14px 32px;
+    display:flex;justify-content:space-between;align-items:center;
+    font-size:11px;text-transform:uppercase;letter-spacing:.18em;
+    position:sticky;top:0;z-index:20;
+  }
+  .topbar .brand{display:flex;align-items:center;gap:10px;font-weight:600}
+  .topbar .brand b{font-family:"Fraunces",serif;font-weight:600;font-size:14px;letter-spacing:.04em;text-transform:none}
+  .topbar .meta{display:flex;gap:24px;color:var(--ink-soft)}
+  .dot{width:6px;height:6px;border-radius:50%;background:var(--accent);display:inline-block;animation:pulse 2.4s infinite}
+  @keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}
+
+  /* ── hero ────────────────────────────────────────── */
+  .hero{
+    padding:80px 32px 64px;
+    border-bottom:1px solid var(--rule);
+    position:relative;
+    overflow:hidden;
+  }
+  .hero-grid{
+    max-width:1280px;margin:0 auto;
+    display:grid;grid-template-columns:1.4fr .9fr;gap:64px;align-items:end;
+  }
+  .for-tag{
+    display:inline-flex;align-items:center;gap:10px;
+    padding:6px 12px 6px 8px;border:1px solid var(--rule);
+    background:var(--ink);color:var(--paper);
+    font-family:"JetBrains Mono",monospace;font-size:11px;
+    letter-spacing:.14em;text-transform:uppercase;
+    margin-bottom:32px;
+  }
+  .for-tag span:first-child{
+    background:var(--accent);color:var(--paper);padding:3px 6px;
+    margin-left:-8px;margin-right:4px;
+    font-weight:600;
+  }
+  h1.title{
+    font-family:"Fraunces",serif;font-weight:300;
+    font-size:clamp(56px,8vw,128px);
+    line-height:.92;letter-spacing:-.035em;
+    margin:0 0 8px;
+  }
+  h1.title em{font-style:italic;color:var(--clay);font-weight:400}
+  .subtitle{
+    font-family:"Fraunces",serif;font-style:italic;font-weight:400;
+    font-size:clamp(20px,2vw,28px);color:var(--ink-soft);
+    max-width:640px;margin:24px 0 0;
+  }
+  .hero-side{
+    border-left:1px solid var(--rule);padding-left:32px;
+    font-size:14px;color:var(--ink-soft);
+  }
+  .hero-side h4{
+    font-family:"JetBrains Mono",monospace;
+    text-transform:uppercase;font-size:10px;letter-spacing:.2em;
+    color:var(--ink);margin:0 0 12px;font-weight:500;
+  }
+  .hero-side p{margin:0 0 18px;line-height:1.55}
+  .hero-side .signoff{
+    font-family:"Fraunces",serif;font-style:italic;font-size:18px;
+    color:var(--ink);margin-top:18px;
+  }
+
+  /* big stat ribbon */
+  .ribbon{
+    background:var(--ink);color:var(--paper);
+    border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);
+    padding:0;
+    overflow:hidden;
+  }
+  .ribbon-grid{
+    max-width:1280px;margin:0 auto;
+    display:grid;grid-template-columns:repeat(5,1fr);
+  }
+  .ribbon-cell{
+    padding:32px 24px;border-right:1px solid #2c2925;
+  }
+  .ribbon-cell:last-child{border-right:none}
+  .ribbon-cell .num{
+    font-family:"Fraunces",serif;font-size:54px;font-weight:300;
+    line-height:1;letter-spacing:-.02em;
+  }
+  .ribbon-cell .num em{font-style:italic;color:var(--gold)}
+  .ribbon-cell .label{
+    font-family:"JetBrains Mono",monospace;font-size:10px;
+    text-transform:uppercase;letter-spacing:.18em;
+    color:#a8a39a;margin-top:8px;
+  }
+
+  /* ── section wrapper ──────────────────────────── */
+  section{padding:96px 32px;border-bottom:1px solid var(--rule);position:relative}
+  .wrap{max-width:1280px;margin:0 auto}
+  .eyebrow{
+    font-family:"JetBrains Mono",monospace;
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--ink-soft);
+    display:flex;align-items:center;gap:14px;margin-bottom:28px;
+  }
+  .eyebrow::before{content:"";width:32px;height:1px;background:var(--ink)}
+  h2.section-title{
+    font-family:"Fraunces",serif;font-weight:300;
+    font-size:clamp(40px,5vw,72px);
+    line-height:1;letter-spacing:-.03em;
+    margin:0 0 48px;max-width:900px;
+  }
+  h2.section-title em{font-style:italic;color:var(--clay);font-weight:400}
+  .lede{
+    font-family:"Fraunces",serif;font-weight:400;
+    font-size:clamp(22px,2.4vw,32px);line-height:1.3;
+    max-width:880px;color:var(--ink-soft);
+    letter-spacing:-.01em;
+  }
+  .lede strong{color:var(--ink);font-weight:500}
+
+  /* ── why-you grid ─────────────────────────────── */
+  .why-grid{
+    margin-top:48px;
+    display:grid;grid-template-columns:repeat(2,1fr);gap:0;
+    border-top:1px solid var(--rule);
+  }
+  .why-cell{
+    padding:36px 0 36px 36px;
+    border-bottom:1px solid var(--rule);
+    border-right:1px solid var(--rule);
+    padding-right:36px;
+  }
+  .why-cell:nth-child(2n){border-right:none}
+  .why-cell:nth-last-child(-n+2){border-bottom:none}
+  .why-cell .num{
+    font-family:"JetBrains Mono",monospace;font-size:11px;
+    color:var(--accent);letter-spacing:.2em;margin-bottom:12px;
+  }
+  .why-cell h3{
+    font-family:"Fraunces",serif;font-weight:400;
+    font-size:26px;line-height:1.15;margin:0 0 14px;letter-spacing:-.01em;
+  }
+  .why-cell h3 em{font-style:italic;color:var(--moss)}
+  .why-cell p{margin:0;color:var(--ink-soft);font-size:15px;line-height:1.6}
+
+  /* ── comp / playbook ────────────────────────── */
+  .playbook{background:var(--paper-2)}
+  .comp-table{
+    margin-top:8px;
+    border:1px solid var(--rule);
+    background:var(--paper);
+  }
+  .comp-row{
+    display:grid;grid-template-columns:1.4fr 1fr 1fr;
+    border-bottom:1px solid var(--rule);
+  }
+  .comp-row:last-child{border-bottom:none}
+  .comp-row.head{background:var(--ink);color:var(--paper)}
+  .comp-row.head > div{
+    font-family:"JetBrains Mono",monospace;font-size:10px;
+    letter-spacing:.2em;text-transform:uppercase;
+    padding:14px 22px;
+  }
+  .comp-row.head > div:first-child{color:var(--gold)}
+  .comp-row > div{
+    padding:22px;border-right:1px solid var(--rule);
+    font-size:15px;
+  }
+  .comp-row > div:last-child{border-right:none}
+  .comp-row .label{
+    font-family:"Fraunces",serif;font-style:italic;
+    color:var(--ink-soft);font-size:16px;
+  }
+  .comp-row .reed{color:var(--ink-soft)}
+  .comp-row .herren{
+    color:var(--ink);font-weight:500;
+    background:rgba(184,138,44,.08);
+  }
+  .comp-row .herren strong{color:var(--clay)}
+
+  /* ── japanese partners section ─────────── */
+  .japanese{
+    background:var(--ink);color:var(--paper);
+    border-bottom:none;
+  }
+  .japanese .eyebrow{color:#a8a39a}
+  .japanese .eyebrow::before{background:var(--gold)}
+  .japanese h2.section-title{color:var(--paper)}
+  .japanese h2.section-title em{color:var(--gold)}
+  .japanese .lede{color:#d4cfc4}
+  .japanese .lede strong{color:var(--paper)}
+  .nash-grid{
+    margin-top:48px;
+    display:grid;grid-template-columns:repeat(3,1fr);gap:0;
+    border:1px solid #3a3733;
+  }
+  .nash-card{
+    padding:32px;border-right:1px solid #3a3733;
+    position:relative;
+  }
+  .nash-card:last-child{border-right:none}
+  .nash-card .ja{
+    font-family:"Fraunces",serif;font-weight:300;
+    font-size:48px;color:var(--gold);
+    line-height:1;letter-spacing:-.02em;
+    margin-bottom:16px;font-style:italic;
+  }
+  .nash-card h4{
+    font-family:"Fraunces",serif;font-weight:400;
+    font-size:22px;margin:0 0 8px;color:var(--paper);
+  }
+  .nash-card .meta{
+    font-family:"JetBrains Mono",monospace;font-size:10px;
+    letter-spacing:.18em;text-transform:uppercase;
+    color:#7a766f;margin-bottom:16px;
+  }
+  .nash-card p{margin:0;color:#c4bfb5;font-size:14px;line-height:1.6}
+  .nash-card .pull{
+    margin-top:16px;padding-top:16px;border-top:1px solid #3a3733;
+    font-family:"Fraunces",serif;font-style:italic;
+    font-size:13px;color:var(--gold);
+  }
+
+  /* ── strategy / aside ──────────────────────── */
+  .strategy-grid{
+    display:grid;grid-template-columns:1.6fr 1fr;gap:64px;align-items:start;
+  }
+  .strategy-grid .aside{
+    border-left:3px solid var(--accent);padding:8px 0 8px 28px;
+    background:var(--paper-2);padding:32px;border:1px solid var(--rule);
+    position:relative;
+  }
+  .aside::before{
+    content:"NOTE";position:absolute;top:-10px;left:24px;
+    background:var(--paper);padding:0 10px;
+    font-family:"JetBrains Mono",monospace;font-size:10px;
+    letter-spacing:.2em;color:var(--accent);
+  }
+  .aside h4{
+    font-family:"Fraunces",serif;font-weight:500;font-size:20px;
+    margin:0 0 12px;
+  }
+  .aside p{font-size:14px;line-height:1.6;color:var(--ink-soft);margin:0 0 12px}
+  .aside p:last-child{margin-bottom:0}
+
+  /* prose */
+  .prose p{
+    font-size:17px;line-height:1.65;color:var(--ink-soft);
+    margin:0 0 22px;max-width:680px;
+  }
+  .prose p strong{color:var(--ink);font-weight:500}
+  .prose p em{font-family:"Fraunces",serif;font-style:italic;color:var(--ink)}
+
+  /* ── owner card ──────────────────────────────── */
+  .owner{background:var(--paper-2)}
+  .owner-card{
+    display:grid;grid-template-columns:auto 1fr auto;gap:48px;align-items:center;
+    border:1px solid var(--rule);background:var(--paper);
+    padding:40px;
+  }
+  .owner-mono{
+    width:120px;height:120px;border-radius:50%;
+    background:linear-gradient(145deg,var(--ink),var(--ink-soft));
+    color:var(--gold);
+    display:flex;align-items:center;justify-content:center;
+    font-family:"Fraunces",serif;font-style:italic;font-weight:300;
+    font-size:42px;letter-spacing:-.04em;
+    border:1px solid var(--rule);
+    box-shadow:6px 6px 0 var(--rule);
+  }
+  .owner-info h3{
+    font-family:"Fraunces",serif;font-weight:400;
+    font-size:30px;margin:0 0 4px;letter-spacing:-.01em;
+  }
+  .owner-info .role{
+    font-family:"JetBrains Mono",monospace;font-size:11px;
+    letter-spacing:.18em;text-transform:uppercase;color:var(--ink-soft);
+    margin-bottom:14px;
+  }
+  .owner-info p{margin:0;font-size:14px;line-height:1.55;color:var(--ink-soft);max-width:520px}
+  .owner-cta a{
+    display:block;font-family:"JetBrains Mono",monospace;font-size:12px;
+    color:var(--ink);padding:6px 0;border-bottom:1px solid var(--rule);
+    letter-spacing:.06em;
+  }
+  .owner-cta a:last-child{border-bottom:none}
+  .owner-cta a span{color:var(--accent);margin-right:8px}
+
+  /* ── final CTA ──────────────────────────────── */
+  .cta{
+    background:var(--accent);color:var(--paper);
+    padding:120px 32px;text-align:center;
+    border-bottom:none;
+    position:relative;overflow:hidden;
+  }
+  .cta::before{
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(circle at 20% 50%,rgba(255,255,255,.08),transparent 40%),
+      radial-gradient(circle at 80% 30%,rgba(255,255,255,.06),transparent 40%);
+    pointer-events:none;
+  }
+  .cta-inner{max-width:900px;margin:0 auto;position:relative}
+  .cta .eyebrow{color:rgba(255,255,255,.7);justify-content:center}
+  .cta .eyebrow::before{background:var(--paper)}
+  .cta h2{
+    font-family:"Fraunces",serif;font-weight:300;
+    font-size:clamp(48px,6vw,88px);line-height:.95;letter-spacing:-.03em;
+    margin:0 0 36px;
+  }
+  .cta h2 em{font-style:italic;color:var(--paper);opacity:.85}
+  .cta-row{
+    display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:24px;
+  }
+  .btn{
+    display:inline-flex;align-items:center;gap:12px;
+    padding:18px 28px;
+    background:var(--paper);color:var(--ink);
+    font-family:"JetBrains Mono",monospace;font-size:12px;
+    letter-spacing:.14em;text-transform:uppercase;font-weight:500;
+    border:1px solid var(--paper);
+    transition:transform .2s ease, box-shadow .2s ease;
+  }
+  .btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+  .btn.ghost{background:transparent;color:var(--paper);border:1px solid rgba(255,255,255,.4)}
+  .btn.ghost:hover{box-shadow:6px 6px 0 rgba(255,255,255,.4)}
+  .btn .arrow{font-size:14px}
+
+  /* ── footer ───────────────────────────── */
+  footer{
+    background:var(--ink);color:#9d988e;
+    padding:48px 32px 32px;
+    font-size:12px;
+  }
+  .foot-grid{
+    max-width:1280px;margin:0 auto;
+    display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;
+    padding-bottom:32px;border-bottom:1px solid #2c2925;
+  }
+  .foot-grid h5{
+    font-family:"JetBrains Mono",monospace;font-size:10px;
+    letter-spacing:.2em;text-transform:uppercase;
+    color:var(--paper);margin:0 0 14px;font-weight:500;
+  }
+  .foot-grid p,.foot-grid a{
+    color:#9d988e;display:block;line-height:1.7;
+  }
+  .foot-grid a:hover{color:var(--gold)}
+  .foot-bottom{
+    max-width:1280px;margin:32px auto 0;
+    display:flex;justify-content:space-between;
+    font-family:"JetBrains Mono",monospace;font-size:10px;
+    letter-spacing:.16em;text-transform:uppercase;
+    color:#5e5a53;
+  }
+  .ccb{color:var(--gold)}
+
+  /* responsive */
+  @media (max-width:980px){
+    .hero{padding:48px 24px 40px}
+    .hero-grid{grid-template-columns:1fr;gap:40px}
+    .hero-side{border-left:none;padding-left:0;border-top:1px solid var(--rule);padding-top:32px}
+    .ribbon-grid{grid-template-columns:repeat(2,1fr)}
+    .ribbon-cell{border-bottom:1px solid #2c2925}
+    .ribbon-cell:nth-child(2n){border-right:none}
+    .ribbon-cell:last-child{grid-column:span 2}
+    section{padding:64px 24px}
+    .why-grid{grid-template-columns:1fr}
+    .why-cell{border-right:none !important;padding-right:0}
+    .why-cell:nth-last-child(-n+2){border-bottom:1px solid var(--rule)}
+    .why-cell:last-child{border-bottom:none}
+    .comp-row{grid-template-columns:1fr}
+    .comp-row > div{border-right:none;border-bottom:1px solid var(--rule)}
+    .comp-row > div:last-child{border-bottom:none}
+    .nash-grid{grid-template-columns:1fr}
+    .nash-card{border-right:none;border-bottom:1px solid #3a3733}
+    .nash-card:last-child{border-bottom:none}
+    .strategy-grid{grid-template-columns:1fr;gap:40px}
+    .owner-card{grid-template-columns:1fr;gap:24px;padding:28px;text-align:center}
+    .owner-mono{margin:0 auto}
+    .topbar{padding:12px 20px;font-size:10px}
+    .topbar .meta{display:none}
+    .foot-grid{grid-template-columns:1fr 1fr;gap:28px}
+    .foot-bottom{flex-direction:column;gap:8px}
+  }
+
+  /* reveal */
+  .reveal{opacity:0;transform:translateY(20px);transition:opacity .9s ease, transform .9s ease}
+  .reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="brand">
+    <span class="dot"></span>
+    <b>Clutch Industries</b>
+    <span style="color:var(--ink-soft);">×</span>
+    <span style="color:var(--ink-soft);">SunCal</span>
+  </div>
+  <div class="meta mono">
+    <span>Private Brief · Salem, OR</span>
+    <span>CCB #212444</span>
+  </div>
+</div>
+
+<main>
+
+<!-- ─── HERO ─── -->
+<section class="hero">
+  <div class="hero-grid">
+    <div>
+      <div class="for-tag reveal in">
+        <span>FOR</span>
+        <span>Matthew Vissotzky · SunCal · Land Acquisition &amp; Development</span>
+      </div>
+      <h1 class="title">Herren<br/><em>Crossing.</em></h1>
+      <p class="subtitle">388 entitled acres inside Salem city limits.<br/>Owner-direct. Shovel-ready. The Salem answer to Reed&rsquo;s Crossing.</p>
+    </div>
+    <aside class="hero-side">
+      <h4>A Personal Note</h4>
+      <p>Matthew &mdash; thanks for the connect. I built this page rather than send a deck because it&rsquo;s easier to forward inside SunCal, and easier to share with NASH and Holt when the time&rsquo;s right.</p>
+      <p>Everything below is the truth as I know it, no broker dressing. If something doesn&rsquo;t fit, tell me and I&rsquo;ll move on. If it does, let&rsquo;s talk.</p>
+      <div class="signoff">&mdash; Chris Blackburn</div>
+    </aside>
+  </div>
+</section>
+
+<!-- ─── STAT RIBBON ─── -->
+<div class="ribbon">
+  <div class="ribbon-grid">
+    <div class="ribbon-cell">
+      <div class="num">388<em>.</em></div>
+      <div class="label">Total Acres · In City</div>
+    </div>
+    <div class="ribbon-cell">
+      <div class="num">CPC&#8209;ZC<em>23</em></div>
+      <div class="label">Zone Change &middot; Approved</div>
+    </div>
+    <div class="ribbon-cell">
+      <div class="num">90<em>+</em></div>
+      <div class="label">RS Acres &middot; Cottage Cluster</div>
+    </div>
+    <div class="ribbon-cell">
+      <div class="num">170<em>.</em></div>
+      <div class="label">IC/IG &middot; Industrial / Solar</div>
+    </div>
+    <div class="ribbon-cell">
+      <div class="num">$425<em>K</em></div>
+      <div class="label">Salem Median &middot; +4.5% YoY</div>
+    </div>
+  </div>
+</div>
+
+<!-- ─── WHY YOU ─── -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow">01 &mdash; Why I sent this to you specifically</div>
+    <h2 class="section-title">You&rsquo;ve already <em>built this deal</em>.<br/>Just twenty miles north.</h2>
+    <p class="lede">Reed&rsquo;s Crossing in Hillsboro is the closest playbook to Herren that exists in Oregon. <strong>You ran that book at Newland and Brookfield before joining SunCal.</strong> The entitlement choreography, the homebuilder distribution, the school-district story, the public-private infrastructure handoff &mdash; you&rsquo;ve done it.</p>
+
+    <div class="why-grid">
+      <div class="why-cell">
+        <div class="num">01 / EXPERIENCE</div>
+        <h3>Newland &amp; Brookfield <em>built Reed&rsquo;s Crossing</em>.</h3>
+        <p>Same Hillsboro project, two ownership eras &mdash; you stayed on the ground through both. Oregon&rsquo;s largest mixed-use master-planned community at 465 acres, 3,500+ units. Herren is its Salem analogue at scale.</p>
+      </div>
+      <div class="why-cell">
+        <div class="num">02 / PORTLAND ROOTS</div>
+        <h3>Capacity Commercial &amp; <em>Wyse</em> &mdash; same town as your Managing Partner.</h3>
+        <p>Matthew Keenen ran SunCal&rsquo;s Portland market entry strategy out of Capacity Commercial. You came up through the same shop. You&rsquo;re the SunCal Pacific Northwest pipeline &mdash; and Salem has been quietly outperforming Portland on housing fundamentals.</p>
+      </div>
+      <div class="why-cell">
+        <div class="num">03 / SUNCAL DNA</div>
+        <h3>Challenging properties, <em>turned into stories</em>.</h3>
+        <p>SunCal&rsquo;s own About page lists military base conversions, redevelopment, hazmat cleanup, historic preservation. Herren is a former state correctional facility on 388 city-limits acres. You don&rsquo;t buy this story off MLS.</p>
+      </div>
+      <div class="why-cell">
+        <div class="num">04 / CAPITAL THESIS</div>
+        <h3>Suburban infill plus <em>vertical rental hold</em>.</h3>
+        <p>Your investor positioning is plain on suncal.com: master-planned communities and suburban infill where you can vertically construct rental projects for long-term ownership. Herren has 170 IC/IG acres alongside the residential &mdash; that&rsquo;s the rental hold built in.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── PLAYBOOK / COMP ─── -->
+<section class="playbook">
+  <div class="wrap">
+    <div class="eyebrow">02 &mdash; The Reed&rsquo;s Crossing Playbook, On Salem Soil</div>
+    <h2 class="section-title">If Reed&rsquo;s Crossing made <em>Hillsboro</em>,<br/>Herren makes <em>South Salem</em>.</h2>
+    <p class="lede">Same template, smaller swing, less competition, lower basis. Salem doesn&rsquo;t have a Reed&rsquo;s Crossing yet. <strong>Herren is the only entitled site at this scale inside the UGB.</strong></p>
+
+    <div class="comp-table" style="margin-top:48px;">
+      <div class="comp-row head">
+        <div>Comparable Variable</div>
+        <div>Reed&rsquo;s Crossing &middot; Hillsboro</div>
+        <div>Herren Crossing &middot; Salem</div>
+      </div>
+      <div class="comp-row">
+        <div class="label">Total acres</div>
+        <div class="reed">~465 acres</div>
+        <div class="herren">388 acres &middot; <strong>inside city limits</strong></div>
+      </div>
+      <div class="comp-row">
+        <div class="label">Entitlement status</div>
+        <div class="reed">Multi-year process, phased</div>
+        <div class="herren">CPC-ZC23-02 zone change <strong>approved</strong></div>
+      </div>
+      <div class="comp-row">
+        <div class="label">Residential program</div>
+        <div class="reed">~2,800 SF + 1,000 MF/condo</div>
+        <div class="herren">90+ RS acres, cottage clusters up to <strong>12 units / 7K SF lot</strong></div>
+      </div>
+      <div class="comp-row">
+        <div class="label">School district</div>
+        <div class="reed">Hillsboro SD</div>
+        <div class="herren">Cascade SD &middot; <strong>strong-rated, low competing supply</strong></div>
+      </div>
+      <div class="comp-row">
+        <div class="label">Commercial / income overlay</div>
+        <div class="reed">~400K SF retail/office in town center</div>
+        <div class="herren">170 IC/IG acres &middot; <strong>industrial + community solar</strong></div>
+      </div>
+      <div class="comp-row">
+        <div class="label">Buyer competition</div>
+        <div class="reed">Brookfield/NASH consolidated</div>
+        <div class="herren"><strong>Owner-direct.</strong> No broker auction.</div>
+      </div>
+      <div class="comp-row">
+        <div class="label">Median home price &middot; YoY</div>
+        <div class="reed">Hillsboro ~$615K</div>
+        <div class="herren">Salem $425K &middot; <strong>South Salem +4.5% YoY</strong></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── JAPANESE PARTNERS ─── -->
+<section class="japanese">
+  <div class="wrap">
+    <div class="eyebrow">03 &mdash; The NASH / Sekisui House Channel</div>
+    <h2 class="section-title">Your Japanese partners are <em>already</em><br/>buying Salem.</h2>
+    <p class="lede">NASH&rsquo;s strategic partnership with Brookfield Residential is now <strong>$1.6B in U.S. assets across 30,000 lots</strong>. Sekisui House bought Holt Homes &mdash; <strong>one of the top builders in Portland</strong>, with 4,800+ lots in 31 communities &mdash; and Holt has already announced <em>Vantage Hills, Salem [Coming Soon]</em>. The PNW thesis is funded. Herren is the missing master-plan to feed it.</p>
+
+    <div class="nash-grid">
+      <div class="nash-card">
+        <div class="ja">積水</div>
+        <div class="meta">Sekisui House Group · since 1960</div>
+        <h4>2.7M+ homes delivered</h4>
+        <p>Japan&rsquo;s largest homebuilder. 96% net-zero new detached in 2025. Targeting 10,000 U.S. homes per year. Triple-A CDP rating. They show up with capital and stay for decades.</p>
+        <div class="pull">&ldquo;A long-haul play.&rdquo; &mdash; HousingWire on Sekisui&rsquo;s PNW entry</div>
+      </div>
+      <div class="nash-card">
+        <div class="ja">NASH</div>
+        <div class="meta">North America Sekisui House · La Jolla</div>
+        <h4>$1.6B with Brookfield</h4>
+        <p>30+ active suburban master-planned communities &middot; 20+ urban infill / TOD. Hiroaki Takahama, CEO. Oregon exposure today via Reed&rsquo;s Crossing &mdash; the same project Matthew helped build.</p>
+        <div class="pull">A Salem MPC at 388 acres fits their portfolio cadence exactly.</div>
+      </div>
+      <div class="nash-card">
+        <div class="ja">Holt</div>
+        <div class="meta">Holt Homes · Vancouver, WA HQ</div>
+        <h4>4,800 lots · 31 communities</h4>
+        <p>Wholly-owned Sekisui subsidiary since Jan 2022. Active in Salem (Vantage Hills), Woodburn, Eugene, Corvallis, McMinnville. Public landowner outreach page. <span style="color:#d4cfc4">971-299-2799.</span></p>
+        <div class="pull">They&rsquo;re already in our market. The question is which deal they anchor.</div>
+      </div>
+    </div>
+
+    <p style="margin-top:48px;color:#a8a39a;font-size:14px;max-width:780px;line-height:1.7;">
+      <span style="color:var(--gold);font-family:JetBrains Mono,monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;">The proposal &middot; </span>
+      Herren Crossing structured as a SunCal-led master plan with NASH capital and Holt as one of the vertical builders. SunCal underwrites and entitles the phasing; NASH provides the patient capital they&rsquo;ve already deployed across five Brookfield MPCs; Holt absorbs single-family lots through a delivery channel they&rsquo;ve already announced for Salem. I&rsquo;m the landowner and a 25-year Salem builder &mdash; I&rsquo;m flexible on structure (sale, option, JV, lease-option) and I want this done right, not just done.
+    </p>
+  </div>
+</section>
+
+<!-- ─── STRATEGY / WHY NOW ─── -->
+<section>
+  <div class="wrap">
+    <div class="eyebrow">04 &mdash; Why this lands in 2026, not 2027</div>
+    <h2 class="section-title">Salem doesn&rsquo;t have a <em>Reed&rsquo;s</em> yet.<br/>Herren is the only one <em>that fits</em>.</h2>
+
+    <div class="strategy-grid">
+      <div class="prose">
+        <p><strong>Salem is the underrated Willamette Valley story.</strong> The capital, two universities within an hour, $425K median, +4.5% YoY in South Salem. We&rsquo;re where Hillsboro was three cycles ago, but with cheaper land and a UGB that doesn&rsquo;t move easily.</p>
+        <p><strong>The 388 acres are inside the city.</strong> Not annexation-pending, not adjacent, not someday. Inside. With CPC-ZC23-02 already approved, the entitlement risk a master developer normally underwrites is largely behind us.</p>
+        <p><strong>The IC/IG component is a real differentiator.</strong> 170 acres of industrial and community-solar-compatible ground gives a long-hold operator a vertical income story alongside the residential roll-up &mdash; <em>exactly</em> the SunCal investor narrative.</p>
+        <p><strong>The window is now.</strong> NASH expanded with Brookfield in March 2025. Holt has Salem on their published map. Sekisui&rsquo;s PNW thesis is funded, but the capital is looking for entitled paper, not raw land. There aren&rsquo;t three of these in the state. There&rsquo;s one.</p>
+      </div>
+      <div class="aside">
+        <h4>Two ways this can move</h4>
+        <p><strong>1. Outright acquisition.</strong> SunCal/NASH buy the master parcel; Clutch Industries can stay on as local construction partner under our CCB or step out cleanly.</p>
+        <p><strong>2. Phased structure.</strong> Sale of the 90-acre RS first to fund infrastructure, with options on subsequent phases including the 170 IC/IG. I have a draft lease-option construction we used on a separate piece &mdash; happy to share.</p>
+        <p><strong>Either way.</strong> AJ Nash at Tradition Real Estate Partners is my leasing/sales partner and is briefed. He can run a clean institutional process if that&rsquo;s easier on your side.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── OWNER ─── -->
+<section class="owner">
+  <div class="wrap">
+    <div class="eyebrow">05 &mdash; Who I am</div>
+    <h2 class="section-title">Owner-direct, <em>twenty-five years</em> in this valley.</h2>
+
+    <div class="owner-card" style="margin-top:32px;">
+      <div class="owner-mono">CB</div>
+      <div class="owner-info">
+        <h3>Chris Blackburn</h3>
+        <div class="role">Principal &middot; Clutch Industries &middot; CCB #212444</div>
+        <p>I own and develop in Salem, Eugene, and Sisters. Clutch Industries handles development and construction. Clutch Property Management oversees 26+ assets at roughly 1M rentable SF. Herren Crossing is mine. I&rsquo;m the right person to call. I don&rsquo;t need a broker to interpret me.</p>
+      </div>
+      <div class="owner-cta">
+        <a href="mailto:chris@clutchindustries.com"><span>&rarr;</span> chris@clutchindustries.com</a>
+        <a href="https://www.clutchindustries.com" target="_blank" rel="noopener"><span>&rarr;</span> clutchindustries.com</a>
+        <a href="https://www.clutchpropertymanagement.com" target="_blank" rel="noopener"><span>&rarr;</span> clutchpropertymanagement.com</a>
+        <a href="https://www.linkedin.com/in/chrisclutch503" target="_blank" rel="noopener"><span>&rarr;</span> @ChrisClutch503 · LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── CTA ─── -->
+<section class="cta">
+  <div class="cta-inner">
+    <div class="eyebrow">06 &mdash; The Ask</div>
+    <h2>One <em>call.</em> Then a site visit.<br/>Then we know.</h2>
+    <p style="font-family:Fraunces,serif;font-style:italic;font-size:22px;color:rgba(255,255,255,.85);max-width:680px;margin:0 auto 32px;">
+      30 minutes on the phone with you, and if there&rsquo;s a there-there, you and a colleague come walk it. I&rsquo;ll have AJ Nash and our entitlement file ready. No deck. Just the dirt and the math.
+    </p>
+    <div class="cta-row">
+      <a class="btn" href="mailto:chris@clutchindustries.com?subject=Herren%20Crossing%20%E2%80%94%20Vissotzky%20%2F%20SunCal&body=Chris%20%E2%80%94%20Saw%20the%20Herren%20brief.%20Let%27s%20pick%20a%20time.">
+        <span class="arrow">&rarr;</span> Email Chris Direct
+      </a>
+      <a class="btn ghost" href="tel:+15035551212">
+        <span class="arrow">&rarr;</span> Call &middot; Schedule a Walk
+      </a>
+    </div>
+    <p style="margin-top:48px;font-family:JetBrains Mono,monospace;font-size:11px;letter-spacing:.2em;color:rgba(255,255,255,.55);">
+      THIS PAGE IS PRIVATE. SHARE FREELY INSIDE SUNCAL, NASH, AND SEKISUI.
+    </p>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-grid">
+    <div>
+      <h5>Clutch Industries</h5>
+      <p>Salem, Oregon &middot; CCB <span class="ccb">#212444</span></p>
+      <p>Development and construction since 2000. Property management of 26+ assets at 1M+ rentable SF across Salem, Eugene, Sisters and Keizer through Clutch Property Management.</p>
+      <p style="margin-top:14px;font-style:italic;font-family:Fraunces,serif;color:#c9c4ba;">&ldquo;Owner-direct, owner-honest.&rdquo;</p>
+    </div>
+    <div>
+      <h5>Asset</h5>
+      <a>Herren Crossing</a>
+      <a>388 acres &middot; Salem city limits</a>
+      <a>CPC-ZC23-02 approved</a>
+      <a>Cascade School District</a>
+    </div>
+    <div>
+      <h5>Audience</h5>
+      <a>SunCal &middot; Land Acquisition</a>
+      <a>NASH &middot; North America Sekisui House</a>
+      <a>Holt Homes &middot; Sekisui PNW</a>
+      <a>Tradition REP &middot; AJ Nash</a>
+    </div>
+    <div>
+      <h5>Companion Brands</h5>
+      <a href="https://www.clutchpropertymanagement.com">Clutch Property Management</a>
+      <a href="https://www.nwrusa.com">NWR Inc.</a>
+      <a href="https://www.aplaceforvets.com">A Place for Vets</a>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>&copy; 2026 Clutch Industries &middot; Private Brief &middot; Not a public offering</span>
+    <span>Prepared for M. Vissotzky &middot; SunCal</span>
+  </div>
+</footer>
+
+</main>
+
+<script>
+  // Subtle reveal on scroll
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  },{threshold:.12});
+  document.querySelectorAll('section, .ribbon, .why-cell, .nash-card').forEach(el=>{
+    el.classList.add('reveal'); io.observe(el);
+  });
+</script>
+
+</body>
+</html>
